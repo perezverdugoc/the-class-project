@@ -1167,3 +1167,70 @@ mark.vars-mark {
    Va en la misma columna que el texto. Para quitarlo, borra este bloque y el <p> en encuesta/index.html. */
 .data-banner__cta { margin: var(--space-sm) 0 0; }
 .enc-page .data-banner__cta { grid-column: 2; margin: 0; }
+
+
+/* ============================================================
+   03-12-2026 · PRIORIDAD 1 Y 2 (sección Encuesta)
+   Para revertir: borra este bloque completo.
+   ============================================================ */
+
+/* Temáticas: de 3 columnas angostas a filas anchas (el texto no cambia).
+   El color de la línea izquierda sigue el diagrama de /proyecto/. */
+.enc-page .tematica-list { grid-template-columns: 1fr; gap: var(--space-md); }
+.enc-page .tematica-item {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  align-items: baseline;
+  gap: var(--space-lg);
+  padding: var(--space-lg) var(--space-xl);
+  box-shadow: inset 4px 0 0 #DDD8C8;
+}
+.enc-page .tematica-item:nth-child(2) { box-shadow: inset 4px 0 0 #128F8A; }
+/* Actitudes políticas: verde oscuro de marca (no rojo/coral, por su connotación política) */
+.enc-page .tematica-item:nth-child(3) { box-shadow: inset 4px 0 0 #074744; }
+.enc-page .tematica-item__val { max-width: 68ch; font-size: var(--text-base); }
+@media (max-width: 700px) {
+  .enc-page .tematica-item { grid-template-columns: 1fr; gap: var(--space-sm); padding: var(--space-lg); }
+}
+
+/* Cómo se mide la red personal: dos citas del cuestionario */
+.enc-gen { display: grid; grid-template-columns: 1fr; gap: var(--space-lg); }
+@media (min-width: 860px) { .enc-gen { grid-template-columns: 1fr 1fr; } }
+.enc-gen__item {
+  margin: 0;
+  padding: var(--space-lg) var(--space-xl);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg);
+}
+.enc-gen__label {
+  font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--color-accent); margin-bottom: var(--space-sm);
+}
+.enc-gen__q {
+  margin: 0 0 var(--space-md);
+  /* IBM Plex Serif: la misma familia del cuestionario oficial (elegida 03-12-2026) */
+  font-family: 'IBM Plex Serif', Georgia, serif; font-size: var(--text-lg); line-height: 1.5; color: var(--color-primary);
+}
+.enc-gen__note { margin: 0; font-size: var(--text-sm); line-height: 1.6; color: var(--color-text-muted); }
+
+/* Botón del banner Base de datos: en celular va bajo el texto (antes quedaba en una 2.ª columna) */
+@media (max-width: 760px) { .enc-page .data-banner__cta { grid-column: 1; } }
+.enc-dots { margin-top: var(--space-lg); }
+
+/* Selección de la muestra: dibujo pequeño en cada paso */
+.enc-step__ill { display: block; height: 48px; margin-bottom: var(--space-md); }
+.enc-step__ill svg { display: block; max-width: 100%; height: 48px; }
+
+/* Casos por zona: un punto = una persona */
+.enc-dots { display: grid; gap: var(--space-md); }
+.enc-dots__row { display: grid; grid-template-columns: 110px 44px minmax(0, 1fr); align-items: start; gap: var(--space-sm); }
+.enc-dots__name { font-size: var(--text-sm); font-weight: 500; color: var(--color-primary); }
+.enc-dots__n { font-size: var(--text-sm); color: var(--color-text-muted); font-variant-numeric: tabular-nums; }
+.enc-dots__grid { display: flex; flex-wrap: wrap; gap: 3px; padding-top: 4px; }
+.enc-dots__grid i { width: 7px; height: 7px; border-radius: 50%; display: block; }
+@media (max-width: 560px) {
+  .enc-dots__row { grid-template-columns: 1fr auto; }
+  .enc-dots__grid { grid-column: 1 / -1; }
+  .enc-dots__grid i { width: 6px; height: 6px; }
+}

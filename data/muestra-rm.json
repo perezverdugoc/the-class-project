@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo": "Distribucion territorial de la muestra",
-    "proyecto": "The Social Survey of Class, Networks and Political Attitudes",
+    "proyecto": "Encuesta Social sobre Clase, Redes y Actitudes Políticas",
     "variables": ["Zona_gs", "Comuna"],
     "n_total": 1251,
     "zonas": 10,
