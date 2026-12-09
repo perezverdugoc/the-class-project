@@ -17,15 +17,16 @@
        PÁGINA: Seminario de cierre (11-12-2026)
        Creada el 24-11-2026. Imágenes en /assets/divulgacion/seminario-cierre/
        25-11-2026: Kessler sin EHESS (Profesor Titular UNLP/UNSAM, Investigador Superior CONICET); afiches con afiliación, ?v=3.
+       09-12-2026: programa completo (sección #programa) y horario 13:15.
        Para quitarla del sitio: borra esta carpeta, su enlace en
        /divulgacion/index.html (Agenda) y su línea en sitemap.xml.
        ============================================================ -->
   <title>Seminario de cierre: Estratificación social y redes personales — The Class Project</title>
-  <meta name="description" content="Seminario de cierre del Proyecto FONDECYT de Iniciación N° 11240249. Viernes 11 de diciembre de 2026, 09:00 a 13:00 hrs., Biblioteca Nicanor Parra, UDP.">
+  <meta name="description" content="Seminario de cierre del Proyecto FONDECYT de Iniciación N° 11240249. Viernes 11 de diciembre de 2026, 09:00 a 13:15 hrs., Biblioteca Nicanor Parra, UDP.">
 
   <!-- Open Graph (vista previa al compartir en redes y WhatsApp) -->
   <meta property="og:title" content="Seminario de cierre: Estratificación social y redes personales">
-  <meta property="og:description" content="Viernes 11 de diciembre, 09:00 a 13:00 hrs. Sala B43, Biblioteca Nicanor Parra, Vergara 324, Santiago. Dos paneles y presentación del libro Una sociología de la vida en común.">
+  <meta property="og:description" content="Viernes 11 de diciembre, 09:00 a 13:15 hrs. Sala B43, Biblioteca Nicanor Parra, Vergara 324, Santiago. Dos paneles y presentación del libro Una sociología de la vida en común.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://theclassproject.cl/divulgacion/notas/seminario-cierre/">
   <meta property="og:image" content="https://theclassproject.cl/assets/divulgacion/seminario-cierre/og-seminario-cierre.jpg?v=3">
@@ -37,7 +38,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://theclassproject.cl/assets/divulgacion/seminario-cierre/og-seminario-cierre.jpg?v=3">
   <meta name="twitter:title" content="Seminario de cierre: Estratificación social y redes personales">
-  <meta name="twitter:description" content="Viernes 11 de diciembre, 09:00 a 13:00 hrs. Biblioteca Nicanor Parra, UDP. Proyecto FONDECYT de Iniciación N° 11240249.">
+  <meta name="twitter:description" content="Viernes 11 de diciembre, 09:00 a 13:15 hrs. Biblioteca Nicanor Parra, UDP. Proyecto FONDECYT de Iniciación N° 11240249.">
   <link rel="canonical" href="https://theclassproject.cl/divulgacion/notas/seminario-cierre/">
   <meta property="article:published_time" content="2026-11-24">
 
@@ -120,6 +121,25 @@
     .libro p { margin: 0 0 var(--space-sm); }
     @media (max-width: 480px) { .libro { grid-template-columns: 88px 1fr; gap: var(--space-md); } .libro img { width: 88px; } }
 
+
+    /* PROGRAMA (09-12-2026): línea de tiempo con hora + contenido */
+    .programa { list-style: none; margin: var(--space-md) 0 var(--space-xl); padding: 0; border-left: 2px solid var(--color-border-light); }
+    .prog-item { display: grid; grid-template-columns: 64px 1fr; gap: var(--space-md); padding: 0 0 var(--space-lg) var(--space-md); position: relative; }
+    .prog-item::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: #0A5F5C; }
+    .prog-item--breve { padding-bottom: var(--space-md); }
+    .prog-item--breve::before { background: var(--color-border); }
+    .prog-hora { font-family: var(--font-display); font-size: 1.25rem; color: #0A5F5C; line-height: 1.2; }
+    .nota-content .prog-titulo { font-family: var(--font-body); font-size: var(--text-base); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--color-primary); margin: 0 0 var(--space-sm); }
+    .prog-item--breve .prog-titulo { font-weight: 500; color: var(--color-text-muted); margin: 0; }
+    .prog-talks { list-style: none; margin: 0 !important; padding: 0; display: flex; flex-direction: column; gap: var(--space-md); }
+    .nota-content .prog-talks li { margin: 0; }
+    .prog-talk { display: flex; flex-direction: column; gap: 2px; }
+    .prog-talk__nombre { font-size: var(--text-base); font-weight: 500; color: var(--color-primary); }
+    .prog-talk__inst { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.45; }
+    .prog-talk__titulo { font-size: var(--text-sm); font-style: italic; color: var(--color-text); line-height: 1.5; margin-top: 2px; }
+    .prog-online { display: inline-block; font-size: 0.7rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #0A5F5C; border: 1px solid #0A5F5C; border-radius: var(--radius-pill); padding: 0 8px; margin-left: 6px; vertical-align: 2px; }
+    .prog-item .libro { margin: 0; }
+    @media (max-width: 480px) { .prog-item { grid-template-columns: 1fr; gap: 4px; } }
     /* Lista de expositores: nombre + afiliación */
     .expositores { list-style: none; margin: var(--space-md) 0 var(--space-lg); padding: 0;
       display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md) var(--space-xl); }
@@ -165,7 +185,7 @@
     "@type": "Event",
     "name": "Seminario de cierre: Estratificación social y redes personales",
     "startDate": "2026-12-11T09:00:00-03:00",
-    "endDate": "2026-12-11T13:00:00-03:00",
+    "endDate": "2026-12-11T13:15:00-03:00",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "eventStatus": "https://schema.org/EventScheduled",
     "location": {
@@ -237,7 +257,7 @@
           <div class="nota-hero__meta">
             <time datetime="2026-12-11T09:00">Viernes 11 de diciembre de 2026</time>
             <span aria-hidden="true">·</span>
-            <span>09:00 a 13:00 hrs.</span>
+            <span>09:00 a 13:15 hrs.</span>
             <span aria-hidden="true">·</span>
             <span>Presencial</span>
           </div>
@@ -272,7 +292,7 @@
               <dt>Fecha</dt>
               <dd>Viernes 11 de diciembre de 2026</dd>
               <dt>Hora</dt>
-              <dd>09:00 a 13:00 hrs.</dd>
+              <dd>09:00 a 13:15 hrs.</dd>
               <dt>Lugar</dt>
               <dd>Sala B43, piso 4, Biblioteca Nicanor Parra, Vergara 324, Santiago</dd>
               <dt>Modalidad</dt>
@@ -290,28 +310,94 @@
             El programa contempla dos paneles, con cuatro ponencias cada uno, y la presentación del libro <em>Una sociología de la vida en común: cómo hacemos amigos, armamos pareja, nos ayudamos y manejamos nuestros conflictos en la Argentina</em> (Siglo XXI Editores, 2025), de los sociólogos argentinos Gabriel Kessler y Juan Ignacio Piovani.
           </p>
 
-          <h2>Presentación del libro</h2>
-          <div class="libro">
-            <img loading="lazy" src="/assets/divulgacion/seminario-cierre/libro-vida-en-comun.webp" width="400" height="600"
-                 alt="Tapa del libro Una sociología de la vida en común, de Gabriel Kessler y Juan Ignacio Piovani (Siglo XXI Editores)">
-            <div>
-              <p><em>Una sociología de la vida en común: cómo hacemos amigos, armamos pareja, nos ayudamos y manejamos nuestros conflictos en la Argentina</em> (Siglo XXI Editores, 2025).</p>
-              <p><span class="expositores__nombre">Gabriel Kessler</span><br>
-                 <span class="expositores__inst">Profesor Titular UNLP/UNSAM<br>Investigador Superior CONICET, Argentina</span></p>
-            </div>
-          </div>
-
-          <h2>Exponen</h2>
-          <ul class="expositores">
-            <li><span class="expositores__nombre">Gabriel Otero</span><span class="expositores__inst">Universidad Diego Portales</span></li>
-            <li><span class="expositores__nombre">Gustavo Ahumada</span><span class="expositores__inst">Pontificia Universidad Católica de Chile</span></li>
-            <li><span class="expositores__nombre">Julio Iturra</span><span class="expositores__inst">Bremen International Graduate School of Social Sciences</span></li>
-            <li><span class="expositores__nombre">Camila Joustra</span><span class="expositores__inst">Lappeenranta-Lahti University of Technology</span></li>
-            <li><span class="expositores__nombre">Francisca Ortiz Ruiz</span><span class="expositores__inst">Universidad Mayor</span></li>
-            <li><span class="expositores__nombre">Trajan Pirkovic</span><span class="expositores__inst">Pontificia Universidad Católica de Chile</span></li>
-            <li><span class="expositores__nombre">Alejandro Plaza</span><span class="expositores__inst">Humboldt University of Berlin</span></li>
-            <li><span class="expositores__nombre">Ignacio Zavala</span><span class="expositores__inst">Pontificia Universidad Católica de Chile</span></li>
-          </ul>
+          <!-- PROGRAMA (09-12-2026). Cada bloque es un <li class="prog-item">:
+               hora a la izquierda, contenido a la derecha. Para cambiar un título,
+               edita el texto dentro de <span class="prog-talk__titulo">. -->
+          <h2 id="programa">Programa</h2>
+          <ol class="programa">
+            <li class="prog-item prog-item--breve">
+              <span class="prog-hora">08:45</span>
+              <div class="prog-cuerpo">
+                <h3 class="prog-titulo">Registro</h3>
+              </div>
+            </li>
+            <li class="prog-item">
+              <span class="prog-hora">09:00</span>
+              <div class="prog-cuerpo">
+                <h3 class="prog-titulo">Panel 1</h3>
+              <ul class="prog-talks">
+                <li class="prog-talk">
+                  <span class="prog-talk__nombre">Gustavo Ahumada</span>
+                  <span class="prog-talk__inst">Pontificia Universidad Católica de Chile</span>
+                  <span class="prog-talk__titulo">Which network resources protect whom? Extensity, contact status and depressive symptoms in Chile</span>
+                </li>
+                <li class="prog-talk">
+                  <span class="prog-talk__nombre">Francisca Ortiz Ruiz</span>
+                  <span class="prog-talk__inst">Universidad Mayor</span>
+                  <span class="prog-talk__titulo">Comprendiendo los cuidados desde la perspectiva relacional y sus redes personales</span>
+                </li>
+                <li class="prog-talk">
+                  <span class="prog-talk__nombre">Trajan Pirkovic</span>
+                  <span class="prog-talk__inst">Pontificia Universidad Católica de Chile</span>
+                  <span class="prog-talk__titulo">El contenido del trabajo como frontera horizontal. Habilidades laborales y clase en las redes de conocidos de la Región Metropolitana</span>
+                </li>
+                <li class="prog-talk">
+                  <span class="prog-talk__nombre">Julio Iturra <span class="prog-online">Online</span></span>
+                  <span class="prog-talk__inst">Bremen International Graduate School of Social Sciences</span>
+                </li>
+              </ul>
+              </div>
+            </li>
+            <li class="prog-item">
+              <span class="prog-hora">10:40</span>
+              <div class="prog-cuerpo">
+                <h3 class="prog-titulo">Presentación del libro</h3>
+                <div class="libro">
+                  <img loading="lazy" src="/assets/divulgacion/seminario-cierre/libro-vida-en-comun.webp" width="400" height="600"
+                       alt="Tapa del libro Una sociología de la vida en común, de Gabriel Kessler y Juan Ignacio Piovani (Siglo XXI Editores)">
+                  <div>
+                    <p><em>Una sociología de la vida en común: cómo hacemos amigos, armamos pareja, nos ayudamos y manejamos nuestros conflictos en la Argentina</em> (Siglo XXI Editores, 2025), de Gabriel Kessler y Juan Ignacio Piovani.</p>
+                    <p><span class="prog-talk__nombre">Presenta Gabriel Kessler</span><br>
+                       <span class="prog-talk__inst">Profesor Titular UNLP/UNSAM<br>Investigador Superior CONICET, Argentina</span></p>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="prog-item prog-item--breve">
+              <span class="prog-hora">11:30</span>
+              <div class="prog-cuerpo">
+                <h3 class="prog-titulo">Café</h3>
+              </div>
+            </li>
+            <li class="prog-item">
+              <span class="prog-hora">11:45</span>
+              <div class="prog-cuerpo">
+                <h3 class="prog-titulo">Panel 2</h3>
+              <ul class="prog-talks">
+                <li class="prog-talk">
+                  <span class="prog-talk__nombre">Camila Joustra <span class="prog-online">Online</span></span>
+                  <span class="prog-talk__inst">Lappeenranta-Lahti University of Technology</span>
+                  <span class="prog-talk__titulo">Redes personales y actitudes hacia la desigualdad en Chile</span>
+                </li>
+                <li class="prog-talk">
+                  <span class="prog-talk__nombre">Ignacio Zavala</span>
+                  <span class="prog-talk__inst">Pontificia Universidad Católica de Chile</span>
+                  <span class="prog-talk__titulo">Fuentes intergeneracionales de homogeneidad y segregación ocupacional en redes de contacto</span>
+                </li>
+                <li class="prog-talk">
+                  <span class="prog-talk__nombre">Alejandro Plaza</span>
+                  <span class="prog-talk__inst">Humboldt University of Berlin</span>
+                  <span class="prog-talk__titulo">When networks become cleavages: Relational consolidation and party-block preferences in Europe</span>
+                </li>
+                <li class="prog-talk">
+                  <span class="prog-talk__nombre">Gabriel Otero</span>
+                  <span class="prog-talk__inst">Universidad Diego Portales</span>
+                  <span class="prog-talk__titulo">Clase, redes personales y actitudes políticas</span>
+                </li>
+              </ul>
+              </div>
+            </li>
+          </ol>
 
           <!-- INSCRIPCIÓN: formulario de Google incrustado.
                Para cambiar de formulario, reemplaza la dirección en src (iframe) y en el enlace de abajo. -->
