@@ -2191,6 +2191,8 @@ strong, b, th { font-weight: 600; }   /* nunca negrita (700) en el sitio */
 .hero-agenda__date  { display: block; font-size: var(--text-sm, 0.875rem); font-weight: 600; color: var(--color-text); }
 .hero-agenda__title { display: block; font-size: var(--text-sm, 0.875rem); font-weight: 500; color: var(--color-primary); line-height: 1.35; margin-top: 2px; }
 .hero-agenda__more  { display: block; font-size: var(--text-xs); font-weight: 600; color: var(--color-accent); margin-top: 6px; }
+/* 10-12-2026: imagen del evento dentro del aviso de agenda (portada con expositores) */
+.hero-agenda__img { display: block; width: 100%; height: auto; border-radius: var(--radius-md, 8px); margin-top: 10px; }
 
 
 /* ============================================================
